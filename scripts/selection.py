@@ -26,21 +26,32 @@ HISTORIQUE = DOCS / "historique.json"
 # Résolution cible (iPhone 15/16 Pro Max : 1290 x 2796). iOS redimensionne si besoin.
 LARGEUR, HAUTEUR = 1290, 2796
 
-# Thèmes par mois (hémisphère nord) : plus fin qu'une simple saison.
+# Thèmes par mois (hémisphère nord) : paysages bruts, pas de fleurs.
 THEMES = {
-    1:  ["snowy forest", "frozen lake", "winter mountains snow", "frost nature", "snowy pine trees", "winter sunrise landscape"],
-    2:  ["snow mountain", "winter forest fog", "frozen waterfall", "frost leaves", "snowdrops flowers", "winter river"],
-    3:  ["spring blossom", "early spring forest", "crocus flowers", "misty spring morning", "budding trees", "spring waterfall"],
-    4:  ["cherry blossom", "spring meadow flowers", "tulip field", "green forest spring", "spring mountain lake", "rain forest moss"],
-    5:  ["wildflower meadow", "lush green forest", "poppy field", "spring hills green", "fern forest", "mountain lake spring"],
-    6:  ["summer meadow", "lavender field", "summer mountains", "turquoise sea cliffs", "sunflower field", "forest sunlight"],
-    7:  ["summer beach", "alpine lake summer", "wheat field sunset", "tropical waterfall", "summer coast", "mountain summer flowers"],
-    8:  ["summer sunset ocean", "golden field", "mountain lake reflection", "sea waves", "desert dunes", "starry night sky"],
-    9:  ["early autumn forest", "vineyard autumn", "misty morning field", "autumn mountain", "golden hour forest", "mushrooms forest"],
-    10: ["autumn forest", "fall foliage", "autumn leaves", "autumn lake reflection", "red maple trees", "foggy autumn"],
-    11: ["foggy forest", "late autumn", "fallen leaves path", "misty mountains", "bare trees fog", "autumn rain nature"],
-    12: ["first snow forest", "winter frost", "snowy mountains", "frozen nature", "snowy cabin forest", "winter night stars"],
+    1:  ["snowy mountain peaks", "frozen lake mountains", "snowy pine forest", "winter alpine landscape", "icy river winter", "snow covered valley"],
+    2:  ["winter mountain ridge", "foggy winter forest", "frozen waterfall", "snowy cliffs", "winter fjord", "glacier landscape"],
+    3:  ["early spring mountains", "misty forest morning", "river valley spring", "mountain stream", "green hills fog", "rocky coastline"],
+    4:  ["green mountain valley", "forest waterfall", "mossy forest", "spring alpine lake", "canyon river", "rainforest trees"],
+    5:  ["lush green forest", "mountain lake", "green valley mountains", "fern forest", "waterfall cliffs", "rolling hills landscape"],
+    6:  ["summer mountains", "turquoise sea cliffs", "alpine lake summer", "forest sunlight", "rocky coast sunset", "mountain road landscape"],
+    7:  ["alpine peaks summer", "ocean waves rocks", "tropical waterfall", "canyon landscape", "desert dunes", "milky way mountains"],
+    8:  ["mountain lake reflection", "sea cliffs sunset", "starry night sky landscape", "volcanic landscape", "desert canyon", "pine forest mountains"],
+    9:  ["early autumn forest", "autumn mountain valley", "misty morning landscape", "golden hour mountains", "forest path autumn", "lake fog autumn"],
+    10: ["autumn forest", "fall foliage mountains", "autumn lake reflection", "autumn road forest", "foggy autumn hills", "larch forest autumn"],
+    11: ["foggy forest", "misty mountains", "late autumn forest", "bare trees fog", "stormy sea", "moody mountain landscape"],
+    12: ["snowy mountains", "first snow forest", "winter frost landscape", "snowy forest night", "frozen landscape", "winter night stars mountains"],
 }
+
+# Toute photo dont la description contient un de ces mots est écartée.
+MOTS_EXCLUS = [
+    "flower", "flowers", "blossom", "petal", "rose", "tulip", "daisy", "lavender", "poppy",
+    "bouquet", "floral", "sunflower", "orchid", "lily", "pink",
+    "woman", "girl", "man ", "person", "people", "child", "couple", "model", "portrait", "hand",
+    "heart", "love", "cup", "coffee", "book", "candle",
+]
+
+# Change ce numéro pour forcer une nouvelle sélection de la semaine en cours.
+VERSION = 2
 
 SAISONS = {12: "Hiver", 1: "Hiver", 2: "Hiver", 3: "Printemps", 4: "Printemps", 5: "Printemps",
            6: "Été", 7: "Été", 8: "Été", 9: "Automne", 10: "Automne", 11: "Automne"}
@@ -78,6 +89,10 @@ def charger(chemin: Path, defaut):
 def photo_valide(p: dict, deja_vus: set) -> bool:
     if p.get("id") in deja_vus:
         return False
+    texte = " ".join(str(p.get(k) or "") for k in ("alt_description", "description")).lower()
+    texte += " " + " ".join(t.get("title", "") for t in p.get("tags", []) if isinstance(t, dict)).lower()
+    if any(m in texte + " " for m in MOTS_EXCLUS):
+        return False
     l, h = p.get("width", 0), p.get("height", 0)
     # Portrait franc et assez de pixels pour un écran Retina
     return h >= 1.4 * l and l >= 2000
@@ -106,7 +121,9 @@ def main():
     # Lancé chaque nuit : si la semaine en cours a déjà sa sélection,
     # on met seulement à jour la photo du jour.
     aujourd_hui = dt.date.today()
-    if "--forcer" not in sys.argv and ecrire_aujourdhui(charger(SEMAINE, {}), aujourd_hui):
+    existante = charger(SEMAINE, {})
+    if ("--forcer" not in sys.argv and existante.get("version") == VERSION
+            and ecrire_aujourdhui(existante, aujourd_hui)):
         return
 
     cle = os.environ.get("UNSPLASH_ACCESS_KEY", "").strip()
@@ -170,6 +187,7 @@ def main():
         sys.exit(f"Seulement {len(jours)} photo(s) trouvée(s) : sélection non publiée.")
 
     donnees = {
+        "version": VERSION,
         "semaine_du": lundi.isoformat(),
         "saison": saison_du_jour(aujourd_hui),
         "genere_le": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
