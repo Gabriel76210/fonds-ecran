@@ -89,12 +89,30 @@ def url_iphone(p: dict) -> str:
     return f"{base}{sep}w={LARGEUR}&h={HAUTEUR}&fit=crop&crop=entropy&fm=jpg&q=85"
 
 
+AUJOURDHUI = DOCS / "aujourdhui.txt"
+
+
+def ecrire_aujourdhui(donnees: dict, d: dt.date) -> bool:
+    """Écrit le lien de la photo du jour (lu par le raccourci iPhone)."""
+    jour = donnees.get("jours", {}).get(d.isoformat())
+    if not jour:
+        return False
+    AUJOURDHUI.write_text(jour["url"], encoding="utf-8")  # sans retour à la ligne
+    print(f"aujourdhui.txt -> {jour['jour']} {d}")
+    return True
+
+
 def main():
+    # Lancé chaque nuit : si la semaine en cours a déjà sa sélection,
+    # on met seulement à jour la photo du jour.
+    aujourd_hui = dt.date.today()
+    if "--forcer" not in sys.argv and ecrire_aujourdhui(charger(SEMAINE, {}), aujourd_hui):
+        return
+
     cle = os.environ.get("UNSPLASH_ACCESS_KEY", "").strip()
     if not cle:
         sys.exit("UNSPLASH_ACCESS_KEY manquante (Settings > Secrets and variables > Actions).")
 
-    aujourd_hui = dt.date.today()
     lundi = aujourd_hui - dt.timedelta(days=aujourd_hui.weekday())
     dates = [lundi + dt.timedelta(days=i) for i in range(7)]
 
@@ -163,6 +181,7 @@ def main():
     SEMAINE.write_text(json.dumps(donnees, ensure_ascii=False, indent=2), encoding="utf-8")
     HISTORIQUE.write_text(json.dumps(historique[-400:], indent=0), encoding="utf-8")
     print("semaine.json écrit.")
+    ecrire_aujourdhui(donnees, aujourd_hui)
 
 
 if __name__ == "__main__":
