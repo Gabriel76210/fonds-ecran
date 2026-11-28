@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Fonds">
+<meta name="theme-color" content="#0e1311">
+<title>Fonds de la semaine</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="icon" href="icones/icone-192.png">
+<style>
+  :root {
+    --fond: #0e1311; --carte: #18201c; --texte: #eef3ef; --doux: #9fb0a6;
+    --accent: #8fd3a8; --rayon: 18px;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--fond); color: var(--texte);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; }
+  body { padding: calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 24px); }
+  header { margin: 4px 4px 18px; }
+  .saison { display: inline-block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--fond); background: var(--accent); padding: 4px 10px; border-radius: 99px; font-weight: 600; }
+  h1 { font-size: 30px; margin: 10px 0 4px; letter-spacing: -.02em; }
+  .sous { color: var(--doux); font-size: 14px; margin: 0; }
+
+  .aujourdhui { position: relative; border-radius: 26px; overflow: hidden; aspect-ratio: 9 / 16;
+    max-height: 62vh; width: 100%; margin-bottom: 22px; background: var(--carte); }
+  .aujourdhui img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .voile { position: absolute; inset: auto 0 0 0; padding: 60px 18px 18px;
+    background: linear-gradient(transparent, rgba(0,0,0,.75)); }
+  .voile .etiquette { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); font-weight: 600; }
+  .voile .desc { font-size: 17px; font-weight: 600; margin: 4px 0 12px; }
+
+  .bouton { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%;
+    border: 0; border-radius: 14px; padding: 14px; font-size: 16px; font-weight: 600;
+    background: rgba(255,255,255,.92); color: #0e1311; text-decoration: none; cursor: pointer; }
+  .bouton.secondaire { background: rgba(255,255,255,.14); color: var(--texte); backdrop-filter: blur(10px); }
+
+  h2 { font-size: 15px; color: var(--doux); font-weight: 600; margin: 0 4px 10px; }
+  .grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .vignette { position: relative; border-radius: 14px; overflow: hidden; aspect-ratio: 9 / 16;
+    background: var(--carte); border: 0; padding: 0; cursor: pointer; }
+  .vignette img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
+  .vignette:active img { transform: scale(.97); }
+  .vignette span { color: #fff; position: absolute; left: 8px; bottom: 7px; font-size: 12px; font-weight: 600;
+    text-shadow: 0 1px 4px rgba(0,0,0,.7); }
+  .vignette.actif { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+  .credits { color: var(--doux); font-size: 12px; margin-top: 22px; line-height: 1.6; }
+  .credits a { color: var(--doux); }
+
+  /* Aperçu plein écran */
+  .apercu { position: fixed; inset: 0; background: #000; display: none; z-index: 10; }
+  .apercu.ouvert { display: block; }
+  .apercu img { width: 100%; height: 100%; object-fit: cover; }
+  .apercu .bas { position: absolute; left: 16px; right: 16px; bottom: calc(env(safe-area-inset-bottom) + 18px);
+    display: grid; gap: 10px; }
+  .apercu .credit { font-size: 12px; color: #ddd; text-align: center; text-shadow: 0 1px 4px #000; }
+  .apercu .credit a { color: #fff; }
+  .erreur { padding: 40px 10px; text-align: center; color: var(--doux); }
+</style>
+</head>
+<body>
+<header>
+  <span class="saison" id="saison">…</span>
+  <h1>Fonds de la semaine</h1>
+  <p class="sous" id="sous">Chargement…</p>
+</header>
+
+<main id="contenu"></main>
+
+<div class="apercu" id="apercu">
+  <img id="apercu-img" alt="">
+  <div class="bas">
+    <a class="bouton" id="apercu-appliquer">Mettre en fond d'écran</a>
+    <button class="bouton secondaire" id="apercu-fermer">Fermer</button>
+    <div class="credit" id="apercu-credit"></div>
+  </div>
+</div>
+
+<script>
+// Nom exact du raccourci créé dans l'app Raccourcis
+const NOM_RACCOURCI = "Fond du jour";
+
+const $ = (id) => document.getElementById(id);
+const dateISO = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+const lienRaccourci = (url) =>
+  "shortcuts://run-shortcut?name=" + encodeURIComponent(NOM_RACCOURCI) +
+  "&input=text&text=" + encodeURIComponent(url);
+const esc = (s) => String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const credit = (p) => `Photo de <a href="${esc(p.lien_auteur)}">${esc(p.auteur)}</a> sur <a href="https://unsplash.com/?utm_source=fonds_ecran_semaine&utm_medium=referral">Unsplash</a>`;
+
+function ouvrir(p) {
+  $("apercu-img").src = p.url;
+  $("apercu-appliquer").href = lienRaccourci(p.url);
+  $("apercu-credit").innerHTML = credit(p);
+  $("apercu").classList.add("ouvert");
+}
+$("apercu-fermer").onclick = () => $("apercu").classList.remove("ouvert");
+
+async function charger() {
+  let data;
+  try {
+    const r = await fetch("semaine.json?t=" + Date.now(), { cache: "no-store" });
+    data = await r.json();
+  } catch (e) {
+    $("contenu").innerHTML = '<p class="erreur">Pas encore de sélection.<br>Lance le workflow « Sélection de la semaine » sur GitHub.</p>';
+    $("sous").textContent = "";
+    return;
+  }
+
+  const cles = Object.keys(data.jours).sort();
+  const auj = dateISO(new Date());
+  const cleAuj = data.jours[auj] ? auj : cles[0];
+  const p = data.jours[cleAuj];
+
+  $("saison").textContent = data.saison;
+  const lundi = new Date(data.semaine_du + "T12:00:00");
+  $("sous").textContent = "Semaine du " + lundi.toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) +
+    " · nouvelle sélection chaque lundi";
+
+  let html = `
+    <section class="aujourdhui" style="background:${esc(p.couleur)}">
+      <img src="${esc(p.url)}" alt="${esc(p.description)}">
+      <div class="voile">
+        <div class="etiquette">${cleAuj === auj ? "Aujourd'hui" : esc(p.jour)}</div>
+        <div class="desc">${esc(p.description || p.theme)}</div>
+        <a class="bouton" href="${esc(lienRaccourci(p.url))}">Mettre en fond d'écran</a>
+      </div>
+    </section>
+    <h2>Toute la semaine</h2>
+    <div class="grille">`;
+  cles.forEach((k) => {
+    const j = data.jours[k];
+    html += `<button class="vignette ${k === cleAuj ? "actif" : ""}" data-cle="${k}" style="background:${esc(j.couleur)}">
+               <img loading="lazy" src="${esc(j.miniature)}" alt="${esc(j.description)}"><span>${esc(j.jour)}</span>
+             </button>`;
+  });
+  html += `</div><p class="credits">${cles.map((k) => esc(data.jours[k].jour) + " : " + credit(data.jours[k])).join("<br>")}</p>`;
+  $("contenu").innerHTML = html;
+  document.querySelectorAll(".vignette").forEach((b) => (b.onclick = () => ouvrir(data.jours[b.dataset.cle])));
+}
+charger();
+</script>
+</body>
+</html>
