@@ -2,11 +2,18 @@ name: Sélection de la semaine
 
 on:
   schedule:
-    - cron: "0 3 * * *"   # chaque nuit à 3 h UTC (4 h à Paris) : photo du jour, nouvelle sélection le lundi
-  workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
+    # Plusieurs passages par nuit (heures UTC) : si GitHub en saute un, le suivant rattrape.
+    - cron: "7 23 * * *"
+    - cron: "17 1 * * *"
+    - cron: "37 3 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: selection
+  cancel-in-progress: false
 
 jobs:
   selection:
@@ -16,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Choisir les photos
+      - name: Choisir les photos / photo du jour
         env:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: python scripts/selection.py
@@ -25,5 +32,7 @@ jobs:
           git config user.name "selection-auto"
           git config user.email "selection-auto@users.noreply.github.com"
           git add docs/
-          git diff --cached --quiet || git commit -m "Fond du $(date +%F)"
+          git diff --cached --quiet && exit 0
+          git commit -m "Fond du $(TZ=Europe/Paris date +%F)"
+          git pull --rebase
           git push
