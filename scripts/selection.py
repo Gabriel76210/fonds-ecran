@@ -17,6 +17,7 @@ import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 RACINE = Path(__file__).resolve().parent.parent
 DOCS = RACINE / "docs"
@@ -120,7 +121,8 @@ def ecrire_aujourdhui(donnees: dict, d: dt.date) -> bool:
 def main():
     # Lancé chaque nuit : si la semaine en cours a déjà sa sélection,
     # on met seulement à jour la photo du jour.
-    aujourd_hui = dt.date.today()
+    # Date à Paris (le script peut tourner avant minuit UTC)
+    aujourd_hui = dt.datetime.now(ZoneInfo("Europe/Paris")).date()
     existante = charger(SEMAINE, {})
     if ("--forcer" not in sys.argv and existante.get("version") == VERSION
             and ecrire_aujourdhui(existante, aujourd_hui)):
@@ -190,7 +192,7 @@ def main():
         "version": VERSION,
         "semaine_du": lundi.isoformat(),
         "saison": saison_du_jour(aujourd_hui),
-        "genere_le": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "genere_le": dt.datetime.now(ZoneInfo("Europe/Paris")).isoformat(timespec="seconds"),
         "resolution": f"{LARGEUR}x{HAUTEUR}",
         "jours": jours,
         # liste ordonnée, pratique pour le raccourci en secours
