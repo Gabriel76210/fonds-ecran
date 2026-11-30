@@ -52,7 +52,7 @@ MOTS_EXCLUS = [
 ]
 
 # Change ce numéro pour forcer une nouvelle sélection de la semaine en cours.
-VERSION = 2
+VERSION = 3
 
 SAISONS = {12: "Hiver", 1: "Hiver", 2: "Hiver", 3: "Printemps", 4: "Printemps", 5: "Printemps",
            6: "Été", 7: "Été", 8: "Été", 9: "Automne", 10: "Automne", 11: "Automne"}
@@ -106,102 +106,114 @@ def url_iphone(p: dict) -> str:
 
 
 AUJOURDHUI = DOCS / "aujourdhui.txt"
+CALENDRIER = DOCS / "calendrier.json"   # toutes les photos prévues, par date
+DOSSIER_JOURS = DOCS / "jours"           # un fichier texte par date, lu par l'iPhone
+AVANCE = 14                              # nombre de jours préparés à l'avance
 
 
-def ecrire_aujourdhui(donnees: dict, d: dt.date) -> bool:
-    """Écrit le lien de la photo du jour (lu par le raccourci iPhone)."""
-    jour = donnees.get("jours", {}).get(d.isoformat())
-    if not jour:
-        return False
-    AUJOURDHUI.write_text(jour["url"], encoding="utf-8")  # sans retour à la ligne
-    print(f"aujourdhui.txt -> {jour['jour']} {d}")
-    return True
-
-
-def main():
-    # Lancé chaque nuit : si la semaine en cours a déjà sa sélection,
-    # on met seulement à jour la photo du jour.
-    # Date à Paris (le script peut tourner avant minuit UTC)
-    aujourd_hui = dt.datetime.now(ZoneInfo("Europe/Paris")).date()
-    existante = charger(SEMAINE, {})
-    if ("--forcer" not in sys.argv and existante.get("version") == VERSION
-            and ecrire_aujourdhui(existante, aujourd_hui)):
-        return
-
-    cle = os.environ.get("UNSPLASH_ACCESS_KEY", "").strip()
-    if not cle:
-        sys.exit("UNSPLASH_ACCESS_KEY manquante (Settings > Secrets and variables > Actions).")
-
-    lundi = aujourd_hui - dt.timedelta(days=aujourd_hui.weekday())
-    dates = [lundi + dt.timedelta(days=i) for i in range(7)]
-
-    historique = charger(HISTORIQUE, [])
-    deja_vus = set(historique)
-
-    jours = {}
-    for i, d in enumerate(dates):
-        themes = THEMES[d.month][:]
-        random.shuffle(themes)
-        choisie = None
-        for theme in themes:
-            try:
-                lot = api("/photos/random", {"query": theme, "orientation": "portrait",
-                                             "content_filter": "high", "count": 15}, cle)
-            except Exception as e:  # quota, réseau…
-                print(f"  ! {theme} : {e}")
-                continue
-            candidates = [p for p in lot if photo_valide(p, deja_vus)]
-            if candidates:
-                # privilégie les photos les plus appréciées
-                candidates.sort(key=lambda p: p.get("likes", 0), reverse=True)
-                choisie = random.choice(candidates[:5])
-                choisie["_theme"] = theme
-                break
-        if not choisie:
-            print(f"Aucune photo trouvée pour {d}")
+def choisir_photo(d: dt.date, cle: str, deja_vus: set):
+    """Choisit une photo pour la date d (thèmes du mois), ou None."""
+    themes = THEMES[d.month][:]
+    random.shuffle(themes)
+    for theme in themes:
+        try:
+            lot = api("/photos/random", {"query": theme, "orientation": "portrait",
+                                         "content_filter": "high", "count": 15}, cle)
+        except Exception as e:  # quota, réseau…
+            print(f"  ! {theme} : {e}")
             continue
-
-        deja_vus.add(choisie["id"])
-        historique.append(choisie["id"])
+        candidates = [p for p in lot if photo_valide(p, deja_vus)]
+        if not candidates:
+            continue
+        candidates.sort(key=lambda p: p.get("likes", 0), reverse=True)
+        p = random.choice(candidates[:5])
         # Règle Unsplash : signaler l'utilisation de la photo
         try:
-            dl = choisie["links"]["download_location"]
-            req = urllib.request.Request(dl, headers={"Authorization": f"Client-ID {cle}"})
+            req = urllib.request.Request(p["links"]["download_location"],
+                                         headers={"Authorization": f"Client-ID {cle}"})
             urllib.request.urlopen(req, timeout=30).read()
         except Exception:
             pass
-
-        u = choisie["user"]
-        jours[d.isoformat()] = {
-            "jour": JOURS[i],
-            "url": url_iphone(choisie),
-            "miniature": choisie["urls"]["small"],
-            "couleur": choisie.get("color", "#333333"),
-            "description": (choisie.get("alt_description") or choisie.get("description") or "").strip().capitalize(),
-            "theme": choisie["_theme"],
+        u = p["user"]
+        return p["id"], {
+            "jour": JOURS[d.weekday()],
+            "url": url_iphone(p),
+            "miniature": p["urls"]["small"],
+            "couleur": p.get("color", "#333333"),
+            "description": (p.get("alt_description") or p.get("description") or "").strip().capitalize(),
+            "theme": theme,
             "auteur": u.get("name", ""),
             "lien_auteur": f"{u['links']['html']}?{UTM}",
-            "lien_photo": f"{choisie['links']['html']}?{UTM}",
+            "lien_photo": f"{p['links']['html']}?{UTM}",
         }
-        print(f"{d} {JOURS[i]:9s} {choisie['_theme']:28s} {u.get('name', '')}")
+    return None
 
-    if len(jours) < 7:
-        sys.exit(f"Seulement {len(jours)} photo(s) trouvée(s) : sélection non publiée.")
 
-    donnees = {
+def main():
+    # Peut tourner à n'importe quelle heure : il complète simplement
+    # le calendrier pour que les 14 prochains jours aient leur photo.
+    aujourd_hui = dt.datetime.now(ZoneInfo("Europe/Paris")).date()
+    lundi = aujourd_hui - dt.timedelta(days=aujourd_hui.weekday())
+
+    calendrier = charger(CALENDRIER, {})
+    if not calendrier:  # première fois : on reprend la sélection existante
+        calendrier = dict(charger(SEMAINE, {}).get("jours", {}))
+    # on oublie ce qui est antérieur à la semaine en cours
+    calendrier = {k: v for k, v in calendrier.items() if k >= lundi.isoformat()}
+
+    voulues = sorted({lundi + dt.timedelta(days=i) for i in range(7)} |
+                     {aujourd_hui + dt.timedelta(days=i) for i in range(AVANCE)})
+    manquantes = [d for d in voulues if d.isoformat() not in calendrier]
+
+    if manquantes:
+        cle = os.environ.get("UNSPLASH_ACCESS_KEY", "").strip()
+        if not cle:
+            sys.exit("UNSPLASH_ACCESS_KEY manquante (Settings > Secrets and variables > Actions).")
+        historique = charger(HISTORIQUE, [])
+        deja_vus = set(historique) | {v["url"] for v in calendrier.values()}
+        for d in manquantes:
+            res = choisir_photo(d, cle, deja_vus)
+            if not res:
+                print(f"Aucune photo trouvée pour {d} (nouvel essai au prochain passage)")
+                continue
+            pid, entree = res
+            deja_vus.add(pid)
+            historique.append(pid)
+            calendrier[d.isoformat()] = entree
+            print(f"{d} {entree['jour']:9s} {entree['theme']:28s} {entree['auteur']}")
+        HISTORIQUE.write_text(json.dumps(historique[-400:], indent=0), encoding="utf-8")
+
+    # 1) calendrier complet
+    CALENDRIER.write_text(json.dumps(dict(sorted(calendrier.items())), ensure_ascii=False, indent=2),
+                          encoding="utf-8")
+
+    # 2) un fichier par date : docs/jours/AAAA-MM-JJ.txt (lu par le raccourci iPhone)
+    DOSSIER_JOURS.mkdir(exist_ok=True)
+    for f in DOSSIER_JOURS.glob("*.txt"):
+        if f.stem not in calendrier:
+            f.unlink()
+    for k, v in calendrier.items():
+        (DOSSIER_JOURS / f"{k}.txt").write_text(v["url"], encoding="utf-8")
+
+    # 3) la semaine en cours pour la page web
+    semaine = {k: calendrier[k] for k in sorted(calendrier)
+               if lundi.isoformat() <= k < (lundi + dt.timedelta(days=7)).isoformat()}
+    SEMAINE.write_text(json.dumps({
         "version": VERSION,
         "semaine_du": lundi.isoformat(),
         "saison": saison_du_jour(aujourd_hui),
         "genere_le": dt.datetime.now(ZoneInfo("Europe/Paris")).isoformat(timespec="seconds"),
         "resolution": f"{LARGEUR}x{HAUTEUR}",
-        "jours": jours,
-        # liste ordonnée, pratique pour le raccourci en secours
-        "liste": [jours[d.isoformat()]["url"] for d in dates],
-    }
-    SEMAINE.write_text(json.dumps(donnees, ensure_ascii=False, indent=2), encoding="utf-8")
-    HISTORIQUE.write_text(json.dumps(historique[-400:], indent=0), encoding="utf-8")
-    print("semaine.json écrit.")
-    ecrire_aujourdhui(donnees, aujourd_hui)
+        "jours": semaine,
+        "liste": [v["url"] for v in semaine.values()],
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 4) compatibilité : ancien fichier unique
+    if aujourd_hui.isoformat() in calendrier:
+        AUJOURDHUI.write_text(calendrier[aujourd_hui.isoformat()]["url"], encoding="utf-8")
+
+    prets = sum(1 for d in voulues if d.isoformat() in calendrier)
+    print(f"{prets}/{len(voulues)} jours prêts, jusqu'au {max(calendrier)}.")
 
 
 if __name__ == "__main__":
