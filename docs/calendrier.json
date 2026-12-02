@@ -152,5 +152,27 @@
     "auteur": "Tesson Thaliath",
     "lien_auteur": "https://unsplash.com/@lazyeyedone?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/brown-rocky-mountain-under-starry-night-78B_asQgBJ4?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2026-12-14": {
+    "jour": "Lundi",
+    "url": "https://images.unsplash.com/photo-1608813626336-33eb744aa3d4?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1608813626336-33eb744aa3d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#5973a6",
+    "description": "Snow covered trees during daytime",
+    "theme": "snowy forest night",
+    "auteur": "Henrijs Hablovs",
+    "lien_auteur": "https://unsplash.com/@henrijs_hablovs?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/snow-covered-trees-during-daytime-t1gw3fpVB9g?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2026-12-15": {
+    "jour": "Mardi",
+    "url": "https://images.unsplash.com/photo-1737323786268-520948429828?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1737323786268-520948429828?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#8c8ca6",
+    "description": "Star trails over a solitary evergreen tree",
+    "theme": "snowy forest night",
+    "auteur": "Hansjörg Rath",
+    "lien_auteur": "https://unsplash.com/@rathaa?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/star-trails-over-a-solitary-evergreen-tree-ghQU3EdBiUg?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
