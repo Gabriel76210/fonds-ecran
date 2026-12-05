@@ -196,5 +196,16 @@
     "auteur": "Artin Bakhan",
     "lien_auteur": "https://unsplash.com/@artinbakhan?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/a-snow-covered-mountain-with-a-clock-tower-in-the-distance-ITj6Q94tsek?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2026-12-18": {
+    "jour": "Vendredi",
+    "url": "https://images.unsplash.com/photo-1608827669088-f2e99b44235d?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDI5NTUyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1608827669088-f2e99b44235d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDI5NTUyfA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#8c8ca6",
+    "description": "Body of water between bare trees during daytime",
+    "theme": "first snow forest",
+    "auteur": "Andres Herrera",
+    "lien_auteur": "https://unsplash.com/@andresherrerapics?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/body-of-water-between-bare-trees-during-daytime-OnmnyEoMtzw?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
