@@ -185,5 +185,16 @@
     "auteur": "Ivan Baton",
     "lien_auteur": "https://unsplash.com/@bat0n?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/streetlight-illuminates-a-snowy-park-at-night-yw6VuvmOKLU?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2026-12-24": {
+    "jour": "Jeudi",
+    "url": "https://images.unsplash.com/photo-1540965564274-c94afd472d96?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2OTU3MTA1fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1540965564274-c94afd472d96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2OTU3MTA1fA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#262626",
+    "description": "Brown wooden house under white sky",
+    "theme": "winter night stars mountains",
+    "auteur": "Casey Horner",
+    "lien_auteur": "https://unsplash.com/@mischievous_penguins?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/brown-wooden-house-under-white-sky-Mi446QuWnac?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
