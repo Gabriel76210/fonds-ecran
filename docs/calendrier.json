@@ -1,81 +1,4 @@
 {
-  "2026-12-07": {
-    "jour": "Lundi",
-    "url": "https://images.unsplash.com/photo-1640684143994-29c439b811dd?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1640684143994-29c439b811dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE4fA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#8c8c8c",
-    "description": "A forest filled with lots of trees covered in snow",
-    "theme": "first snow forest",
-    "auteur": "Pascal Bullan",
-    "lien_auteur": "https://unsplash.com/@jetztabertempo?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/a-forest-filled-with-lots-of-trees-covered-in-snow-BuOr6B4GhYc?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-08": {
-    "jour": "Mardi",
-    "url": "https://images.unsplash.com/photo-1698270445427-683f8f728ba3?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1698270445427-683f8f728ba3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE5fA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#594059",
-    "description": "A snow covered mountain under a purple sky",
-    "theme": "snowy forest night",
-    "auteur": "Alex Moliski",
-    "lien_auteur": "https://unsplash.com/@alexmoliski?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/a-snow-covered-mountain-under-a-purple-sky--FbFNVM0zgs?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-09": {
-    "jour": "Mercredi",
-    "url": "https://images.unsplash.com/photo-1610400131057-851685802145?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1610400131057-851685802145?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE5fA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#262640",
-    "description": "Snow covered road between trees during night time",
-    "theme": "snowy forest night",
-    "auteur": "Magnus Östberg",
-    "lien_auteur": "https://unsplash.com/@magnusostberg?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/snow-covered-road-between-trees-during-night-time-PXx8cVfk7Hw?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-10": {
-    "jour": "Jeudi",
-    "url": "https://images.unsplash.com/photo-1718648815184-71b4659b5f21?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1718648815184-71b4659b5f21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE5fA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#0c4059",
-    "description": "A night sky with stars and trees in the foreground",
-    "theme": "snowy forest night",
-    "auteur": "Artem Stoliar",
-    "lien_auteur": "https://unsplash.com/@tioma_st?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/a-night-sky-with-stars-and-trees-in-the-foreground-ATTwvtyExIw?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-11": {
-    "jour": "Vendredi",
-    "url": "https://images.unsplash.com/photo-1612099453233-4b1bb44c2c01?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1612099453233-4b1bb44c2c01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE5fA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#f3f3f3",
-    "description": "Snow covered trees during daytime",
-    "theme": "first snow forest",
-    "auteur": "Tomáš Malík",
-    "lien_auteur": "https://unsplash.com/@malcoo?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/snow-covered-trees-during-daytime-xvQHkZxTKAo?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-12": {
-    "jour": "Samedi",
-    "url": "https://images.unsplash.com/photo-1714234350922-94d758f6c52d?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1714234350922-94d758f6c52d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODE5fA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#595959",
-    "description": "The sun shines through the trees in the snow",
-    "theme": "first snow forest",
-    "auteur": "Miikka Luotio",
-    "lien_auteur": "https://unsplash.com/@mluotio83?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/the-sun-shines-through-the-trees-in-the-snow-80DXK7y2SQQ?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-13": {
-    "jour": "Dimanche",
-    "url": "https://images.unsplash.com/photo-1624724587078-df79f0084930?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODIwfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1624724587078-df79f0084930?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDYzODIwfA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#0c2626",
-    "description": "Brown rocky mountain under starry night",
-    "theme": "winter night stars mountains",
-    "auteur": "Tesson Thaliath",
-    "lien_auteur": "https://unsplash.com/@lazyeyedone?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/brown-rocky-mountain-under-starry-night-78B_asQgBJ4?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
   "2026-12-14": {
     "jour": "Lundi",
     "url": "https://images.unsplash.com/photo-1608813626336-33eb744aa3d4?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
@@ -218,5 +141,16 @@
     "auteur": "Wil Stewart",
     "lien_auteur": "https://unsplash.com/@wilstewart3?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/forest-trees-covered-by-snow-8_1UvWYAEnc?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2026-12-27": {
+    "jour": "Dimanche",
+    "url": "https://images.unsplash.com/photo-1671652207448-e2e723c97010?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MjEwNDI5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1671652207448-e2e723c97010?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MjEwNDI5fA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#c0d9d9",
+    "description": "A snowy field with trees in the distance",
+    "theme": "first snow forest",
+    "auteur": "Ainārs Cekuls",
+    "lien_auteur": "https://unsplash.com/@ainarscekuls?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/a-snowy-field-with-trees-in-the-distance-oyxqk1AXaf0?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
