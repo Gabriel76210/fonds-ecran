@@ -152,5 +152,16 @@
     "auteur": "Ainārs Cekuls",
     "lien_auteur": "https://unsplash.com/@ainarscekuls?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/a-snowy-field-with-trees-in-the-distance-oyxqk1AXaf0?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2026-12-28": {
+    "jour": "Lundi",
+    "url": "https://images.unsplash.com/photo-1528999067745-4ee45761f79f?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MzE3Mzk2fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1528999067745-4ee45761f79f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MzE3Mzk2fA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#d9d9d9",
+    "description": "Pine trees covered with snow",
+    "theme": "snowy mountains",
+    "auteur": "Harry Hundal",
+    "lien_auteur": "https://unsplash.com/@harryhundal1?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/pine-trees-covered-with-snow-3X3NdHDEF3c?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
