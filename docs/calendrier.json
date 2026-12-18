@@ -185,5 +185,16 @@
     "auteur": "India Hambloch",
     "lien_auteur": "https://unsplash.com/@indiewild_?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/a-snow-covered-hillside-with-trees-and-a-house-nM7fdU8dWFI?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2026-12-31": {
+    "jour": "Jeudi",
+    "url": "https://images.unsplash.com/photo-1670910536983-b6f89f4cc6ec?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NjA5MTAzfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1670910536983-b6f89f4cc6ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NjA5MTAzfA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#8c8c8c",
+    "description": "A close up of a plant with some water droplets on it",
+    "theme": "winter frost landscape",
+    "auteur": "Ch Photography",
+    "lien_auteur": "https://unsplash.com/@ch_photography?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/a-close-up-of-a-plant-with-some-water-droplets-on-it-c6jcvFWI_oQ?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
