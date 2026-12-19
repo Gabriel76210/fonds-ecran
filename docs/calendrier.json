@@ -196,5 +196,16 @@
     "auteur": "Ch Photography",
     "lien_auteur": "https://unsplash.com/@ch_photography?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/a-close-up-of-a-plant-with-some-water-droplets-on-it-c6jcvFWI_oQ?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2027-01-01": {
+    "jour": "Vendredi",
+    "url": "https://images.unsplash.com/photo-1786466108790-43fd12531e07?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NjkyNjUyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1786466108790-43fd12531e07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NjkyNjUyfA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#73a6d9",
+    "description": "A snow-capped mountain peak rising above a dense evergreen forest in a valley",
+    "theme": "snow covered valley",
+    "auteur": "Liosha Shyp",
+    "lien_auteur": "https://unsplash.com/@liosha_shyp?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/snow-capped-mountain-peak-above-forest-jDHNln1qv7E?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
