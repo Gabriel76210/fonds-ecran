@@ -152,5 +152,16 @@
     "auteur": "Garvit",
     "lien_auteur": "https://unsplash.com/@photophilic_spook?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/a-snow-covered-mountain-with-a-lake-in-the-foreground-uvOlQUWIFhg?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2027-01-04": {
+    "jour": "Lundi",
+    "url": "https://images.unsplash.com/photo-1771711374445-5f3eb006f4b3?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3ODk2OTUzfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1771711374445-5f3eb006f4b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3ODk2OTUzfA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#f3f3f3",
+    "description": "Frozen lake with snow-capped mountains under a cloudy sky",
+    "theme": "frozen lake mountains",
+    "auteur": "Ali Kazal",
+    "lien_auteur": "https://unsplash.com/@lureofadventure?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/frozen-lake-with-snow-capped-mountains-under-a-cloudy-sky-X6daVhb2mXM?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
