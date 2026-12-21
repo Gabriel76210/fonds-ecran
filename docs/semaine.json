@@ -1,95 +1,95 @@
 {
   "version": 3,
-  "semaine_du": "2026-12-14",
-  "saison": "Automne",
-  "genere_le": "2026-12-20T21:45:05+01:00",
+  "semaine_du": "2026-12-21",
+  "saison": "Hiver",
+  "genere_le": "2026-12-21T20:13:40+01:00",
   "resolution": "1290x2796",
   "jours": {
-    "2026-12-14": {
+    "2026-12-21": {
       "jour": "Lundi",
-      "url": "https://images.unsplash.com/photo-1608813626336-33eb744aa3d4?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-      "miniature": "https://images.unsplash.com/photo-1608813626336-33eb744aa3d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&q=80&w=400",
-      "couleur": "#5973a6",
-      "description": "Snow covered trees during daytime",
-      "theme": "snowy forest night",
-      "auteur": "Henrijs Hablovs",
-      "lien_auteur": "https://unsplash.com/@henrijs_hablovs?utm_source=fonds_ecran_semaine&utm_medium=referral",
-      "lien_photo": "https://unsplash.com/photos/snow-covered-trees-during-daytime-t1gw3fpVB9g?utm_source=fonds_ecran_semaine&utm_medium=referral"
+      "url": "https://images.unsplash.com/photo-1701711733169-cb7ce6a2a10e?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Njg0NTEyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+      "miniature": "https://images.unsplash.com/photo-1701711733169-cb7ce6a2a10e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Njg0NTEyfA&ixlib=rb-4.1.0&q=80&w=400",
+      "couleur": "#d9d9d9",
+      "description": "A body of water surrounded by trees covered in snow",
+      "theme": "winter frost landscape",
+      "auteur": "Polina Kuzovkova",
+      "lien_auteur": "https://unsplash.com/@p_kuzovkova?utm_source=fonds_ecran_semaine&utm_medium=referral",
+      "lien_photo": "https://unsplash.com/photos/a-body-of-water-surrounded-by-trees-covered-in-snow-opLMaRCnaBU?utm_source=fonds_ecran_semaine&utm_medium=referral"
     },
-    "2026-12-15": {
+    "2026-12-22": {
       "jour": "Mardi",
-      "url": "https://images.unsplash.com/photo-1737323786268-520948429828?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-      "miniature": "https://images.unsplash.com/photo-1737323786268-520948429828?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&q=80&w=400",
-      "couleur": "#8c8ca6",
-      "description": "Star trails over a solitary evergreen tree",
-      "theme": "snowy forest night",
-      "auteur": "Hansjörg Rath",
-      "lien_auteur": "https://unsplash.com/@rathaa?utm_source=fonds_ecran_semaine&utm_medium=referral",
-      "lien_photo": "https://unsplash.com/photos/star-trails-over-a-solitary-evergreen-tree-ghQU3EdBiUg?utm_source=fonds_ecran_semaine&utm_medium=referral"
+      "url": "https://images.unsplash.com/photo-1761773518177-bdd2850a4544?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Nzg0ODk4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+      "miniature": "https://images.unsplash.com/photo-1761773518177-bdd2850a4544?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Nzg0ODk4fA&ixlib=rb-4.1.0&q=80&w=400",
+      "couleur": "#8ca6c0",
+      "description": "Frozen river with bare trees in foreground at dusk",
+      "theme": "frozen landscape",
+      "auteur": "Dmytro Rudkovskyi",
+      "lien_auteur": "https://unsplash.com/@cmere?utm_source=fonds_ecran_semaine&utm_medium=referral",
+      "lien_photo": "https://unsplash.com/photos/frozen-river-with-bare-trees-in-foreground-at-dusk-w41YxExMacw?utm_source=fonds_ecran_semaine&utm_medium=referral"
     },
-    "2026-12-16": {
+    "2026-12-23": {
       "jour": "Mercredi",
-      "url": "https://images.unsplash.com/photo-1518590001050-fbf157f3d6dd?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Mjk4MzM5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-      "miniature": "https://images.unsplash.com/photo-1518590001050-fbf157f3d6dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Mjk4MzM5fA&ixlib=rb-4.1.0&q=80&w=400",
+      "url": "https://images.unsplash.com/photo-1763895668632-8145aa539123?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODYxNjAwfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+      "miniature": "https://images.unsplash.com/photo-1763895668632-8145aa539123?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODYxNjAwfA&ixlib=rb-4.1.0&q=80&w=400",
       "couleur": "#262626",
-      "description": "Yosimete falls under starry sky during daytime",
+      "description": "Streetlight illuminates a snowy park at night",
+      "theme": "snowy forest night",
+      "auteur": "Ivan Baton",
+      "lien_auteur": "https://unsplash.com/@bat0n?utm_source=fonds_ecran_semaine&utm_medium=referral",
+      "lien_photo": "https://unsplash.com/photos/streetlight-illuminates-a-snowy-park-at-night-yw6VuvmOKLU?utm_source=fonds_ecran_semaine&utm_medium=referral"
+    },
+    "2026-12-24": {
+      "jour": "Jeudi",
+      "url": "https://images.unsplash.com/photo-1540965564274-c94afd472d96?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2OTU3MTA1fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+      "miniature": "https://images.unsplash.com/photo-1540965564274-c94afd472d96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2OTU3MTA1fA&ixlib=rb-4.1.0&q=80&w=400",
+      "couleur": "#262626",
+      "description": "Brown wooden house under white sky",
       "theme": "winter night stars mountains",
       "auteur": "Casey Horner",
       "lien_auteur": "https://unsplash.com/@mischievous_penguins?utm_source=fonds_ecran_semaine&utm_medium=referral",
-      "lien_photo": "https://unsplash.com/photos/yosimete-falls-under-starry-sky-during-daytime-wT0gx6mFsD0?utm_source=fonds_ecran_semaine&utm_medium=referral"
+      "lien_photo": "https://unsplash.com/photos/brown-wooden-house-under-white-sky-Mi446QuWnac?utm_source=fonds_ecran_semaine&utm_medium=referral"
     },
-    "2026-12-17": {
-      "jour": "Jeudi",
-      "url": "https://images.unsplash.com/photo-1638902061166-72cc9d6b1f98?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDA3NzI5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-      "miniature": "https://images.unsplash.com/photo-1638902061166-72cc9d6b1f98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDA3NzI5fA&ixlib=rb-4.1.0&q=80&w=400",
-      "couleur": "#26738c",
-      "description": "A snow covered mountain with a clock tower in the distance",
-      "theme": "snowy forest night",
-      "auteur": "Artin Bakhan",
-      "lien_auteur": "https://unsplash.com/@artinbakhan?utm_source=fonds_ecran_semaine&utm_medium=referral",
-      "lien_photo": "https://unsplash.com/photos/a-snow-covered-mountain-with-a-clock-tower-in-the-distance-ITj6Q94tsek?utm_source=fonds_ecran_semaine&utm_medium=referral"
-    },
-    "2026-12-18": {
+    "2026-12-25": {
       "jour": "Vendredi",
-      "url": "https://images.unsplash.com/photo-1608827669088-f2e99b44235d?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDI5NTUyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-      "miniature": "https://images.unsplash.com/photo-1608827669088-f2e99b44235d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDI5NTUyfA&ixlib=rb-4.1.0&q=80&w=400",
-      "couleur": "#8c8ca6",
-      "description": "Body of water between bare trees during daytime",
-      "theme": "first snow forest",
-      "auteur": "Andres Herrera",
-      "lien_auteur": "https://unsplash.com/@andresherrerapics?utm_source=fonds_ecran_semaine&utm_medium=referral",
-      "lien_photo": "https://unsplash.com/photos/body-of-water-between-bare-trees-during-daytime-OnmnyEoMtzw?utm_source=fonds_ecran_semaine&utm_medium=referral"
+      "url": "https://images.unsplash.com/photo-1770793861392-5f0223651d19?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MDQzMDIzfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+      "miniature": "https://images.unsplash.com/photo-1770793861392-5f0223651d19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MDQzMDIzfA&ixlib=rb-4.1.0&q=80&w=400",
+      "couleur": "#0c2640",
+      "description": "Snowy mountain range under a dark blue twilight sky",
+      "theme": "winter night stars mountains",
+      "auteur": "Kseniia Lobko",
+      "lien_auteur": "https://unsplash.com/@hello_kseniia?utm_source=fonds_ecran_semaine&utm_medium=referral",
+      "lien_photo": "https://unsplash.com/photos/snowy-mountain-range-under-a-dark-blue-twilight-sky-YHKVnvCAU30?utm_source=fonds_ecran_semaine&utm_medium=referral"
     },
-    "2026-12-19": {
+    "2026-12-26": {
       "jour": "Samedi",
-      "url": "https://images.unsplash.com/photo-1512770602775-95a6980f0737?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NTEzMzA5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-      "miniature": "https://images.unsplash.com/photo-1512770602775-95a6980f0737?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NTEzMzA5fA&ixlib=rb-4.1.0&q=80&w=400",
-      "couleur": "#d9d9d9",
-      "description": "Grayscale photo of snow covered mountain and trees",
-      "theme": "first snow forest",
-      "auteur": "Klemen Vrankar",
-      "lien_auteur": "https://unsplash.com/@klemenvrankar?utm_source=fonds_ecran_semaine&utm_medium=referral",
-      "lien_photo": "https://unsplash.com/photos/grayscale-photo-of-snow-covered-mountain-and-trees-mYL3OWayfUc?utm_source=fonds_ecran_semaine&utm_medium=referral"
+      "url": "https://images.unsplash.com/photo-1452302464225-6f4b431f3189?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTI0NzY3fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+      "miniature": "https://images.unsplash.com/photo-1452302464225-6f4b431f3189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTI0NzY3fA&ixlib=rb-4.1.0&q=80&w=400",
+      "couleur": "#0c4073",
+      "description": "Forest trees covered by snow",
+      "theme": "snowy mountains",
+      "auteur": "Wil Stewart",
+      "lien_auteur": "https://unsplash.com/@wilstewart3?utm_source=fonds_ecran_semaine&utm_medium=referral",
+      "lien_photo": "https://unsplash.com/photos/forest-trees-covered-by-snow-8_1UvWYAEnc?utm_source=fonds_ecran_semaine&utm_medium=referral"
     },
-    "2026-12-20": {
+    "2026-12-27": {
       "jour": "Dimanche",
-      "url": "https://images.unsplash.com/photo-1641743442441-a3d58aaed6ff?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NjAwMzIyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-      "miniature": "https://images.unsplash.com/photo-1641743442441-a3d58aaed6ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NjAwMzIyfA&ixlib=rb-4.1.0&q=80&w=400",
-      "couleur": "#0c2626",
-      "description": "A path through a snowy forest with trees",
-      "theme": "snowy forest night",
-      "auteur": "Anastasiya Leskova",
-      "lien_auteur": "https://unsplash.com/@a_leskova?utm_source=fonds_ecran_semaine&utm_medium=referral",
-      "lien_photo": "https://unsplash.com/photos/a-path-through-a-snowy-forest-with-trees-Co1dHrdp5jA?utm_source=fonds_ecran_semaine&utm_medium=referral"
+      "url": "https://images.unsplash.com/photo-1671652207448-e2e723c97010?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MjEwNDI5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+      "miniature": "https://images.unsplash.com/photo-1671652207448-e2e723c97010?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MjEwNDI5fA&ixlib=rb-4.1.0&q=80&w=400",
+      "couleur": "#c0d9d9",
+      "description": "A snowy field with trees in the distance",
+      "theme": "first snow forest",
+      "auteur": "Ainārs Cekuls",
+      "lien_auteur": "https://unsplash.com/@ainarscekuls?utm_source=fonds_ecran_semaine&utm_medium=referral",
+      "lien_photo": "https://unsplash.com/photos/a-snowy-field-with-trees-in-the-distance-oyxqk1AXaf0?utm_source=fonds_ecran_semaine&utm_medium=referral"
     }
   },
   "liste": [
-    "https://images.unsplash.com/photo-1608813626336-33eb744aa3d4?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "https://images.unsplash.com/photo-1737323786268-520948429828?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTk1MDQ4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "https://images.unsplash.com/photo-1518590001050-fbf157f3d6dd?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Mjk4MzM5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "https://images.unsplash.com/photo-1638902061166-72cc9d6b1f98?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDA3NzI5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "https://images.unsplash.com/photo-1608827669088-f2e99b44235d?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDI5NTUyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "https://images.unsplash.com/photo-1512770602775-95a6980f0737?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NTEzMzA5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "https://images.unsplash.com/photo-1641743442441-a3d58aaed6ff?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NjAwMzIyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85"
+    "https://images.unsplash.com/photo-1701711733169-cb7ce6a2a10e?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Njg0NTEyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "https://images.unsplash.com/photo-1761773518177-bdd2850a4544?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Nzg0ODk4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "https://images.unsplash.com/photo-1763895668632-8145aa539123?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODYxNjAwfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "https://images.unsplash.com/photo-1540965564274-c94afd472d96?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2OTU3MTA1fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "https://images.unsplash.com/photo-1770793861392-5f0223651d19?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MDQzMDIzfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "https://images.unsplash.com/photo-1452302464225-6f4b431f3189?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTI0NzY3fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "https://images.unsplash.com/photo-1671652207448-e2e723c97010?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MjEwNDI5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85"
   ]
 }
