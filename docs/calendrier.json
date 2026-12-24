@@ -174,5 +174,16 @@
     "auteur": "Tao Yuan",
     "lien_auteur": "https://unsplash.com/@peek_a_boo_who?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/a-close-up-of-a-bunch-of-plastic-wrapped-in-plastic-KxcIDo_Xtao?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2027-01-06": {
+    "jour": "Mercredi",
+    "url": "https://images.unsplash.com/photo-1767951444311-faf30347e26b?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4MTMwMjcyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1767951444311-faf30347e26b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4MTMwMjcyfA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#c0c0c0",
+    "description": "Snow-covered mountains at sunrise with a village below",
+    "theme": "snow covered valley",
+    "auteur": "Ale",
+    "lien_auteur": "https://unsplash.com/@goodguyale?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/snow-covered-mountains-at-sunrise-with-a-village-below-Qoo_rffuffg?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
