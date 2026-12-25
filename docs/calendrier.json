@@ -185,5 +185,16 @@
     "auteur": "Ale",
     "lien_auteur": "https://unsplash.com/@goodguyale?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/snow-covered-mountains-at-sunrise-with-a-village-below-Qoo_rffuffg?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2027-01-07": {
+    "jour": "Jeudi",
+    "url": "https://images.unsplash.com/photo-1740427773527-af107c926212?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4MjE2ODg1fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1740427773527-af107c926212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4MjE2ODg1fA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#c0d9d9",
+    "description": "A stream running through a snow covered landscape",
+    "theme": "snow covered valley",
+    "auteur": "Hiriel",
+    "lien_auteur": "https://unsplash.com/@hiriel?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/a-stream-running-through-a-snow-covered-landscape-BGQMvSW0yhY?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
