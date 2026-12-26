@@ -196,5 +196,16 @@
     "auteur": "Hiriel",
     "lien_auteur": "https://unsplash.com/@hiriel?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/a-stream-running-through-a-snow-covered-landscape-BGQMvSW0yhY?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2027-01-08": {
+    "jour": "Vendredi",
+    "url": "https://images.unsplash.com/photo-1777917743624-b6c040db74a9?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4Mjk5OTQ0fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1777917743624-b6c040db74a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4Mjk5OTQ0fA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#d9d9d9",
+    "description": "Snow-covered mountains under a cloudy sky",
+    "theme": "winter alpine landscape",
+    "auteur": "Jonah Townsley",
+    "lien_auteur": "https://unsplash.com/@jonah_t?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/snow-covered-mountains-under-a-cloudy-sky-p8n-1oasy5g?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
