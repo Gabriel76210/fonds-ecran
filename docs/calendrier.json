@@ -207,5 +207,16 @@
     "auteur": "Jonah Townsley",
     "lien_auteur": "https://unsplash.com/@jonah_t?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/snow-covered-mountains-under-a-cloudy-sky-p8n-1oasy5g?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2027-01-09": {
+    "jour": "Samedi",
+    "url": "https://images.unsplash.com/photo-1665849867526-dad36e8f86df?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4Mzg4NTEyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1665849867526-dad36e8f86df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4Mzg4NTEyfA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#0c2640",
+    "description": "A mountain with snow",
+    "theme": "snow covered valley",
+    "auteur": "Shai Pal",
+    "lien_auteur": "https://unsplash.com/@shaipal?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/a-mountain-with-snow-X0D4yIhkz1o?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
