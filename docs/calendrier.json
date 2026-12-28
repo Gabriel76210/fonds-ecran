@@ -1,81 +1,4 @@
 {
-  "2026-12-21": {
-    "jour": "Lundi",
-    "url": "https://images.unsplash.com/photo-1701711733169-cb7ce6a2a10e?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Njg0NTEyfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1701711733169-cb7ce6a2a10e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Njg0NTEyfA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#d9d9d9",
-    "description": "A body of water surrounded by trees covered in snow",
-    "theme": "winter frost landscape",
-    "auteur": "Polina Kuzovkova",
-    "lien_auteur": "https://unsplash.com/@p_kuzovkova?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/a-body-of-water-surrounded-by-trees-covered-in-snow-opLMaRCnaBU?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-22": {
-    "jour": "Mardi",
-    "url": "https://images.unsplash.com/photo-1761773518177-bdd2850a4544?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Nzg0ODk4fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1761773518177-bdd2850a4544?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2Nzg0ODk4fA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#8ca6c0",
-    "description": "Frozen river with bare trees in foreground at dusk",
-    "theme": "frozen landscape",
-    "auteur": "Dmytro Rudkovskyi",
-    "lien_auteur": "https://unsplash.com/@cmere?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/frozen-river-with-bare-trees-in-foreground-at-dusk-w41YxExMacw?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-23": {
-    "jour": "Mercredi",
-    "url": "https://images.unsplash.com/photo-1763895668632-8145aa539123?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODYxNjAwfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1763895668632-8145aa539123?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODYxNjAwfA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#262626",
-    "description": "Streetlight illuminates a snowy park at night",
-    "theme": "snowy forest night",
-    "auteur": "Ivan Baton",
-    "lien_auteur": "https://unsplash.com/@bat0n?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/streetlight-illuminates-a-snowy-park-at-night-yw6VuvmOKLU?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-24": {
-    "jour": "Jeudi",
-    "url": "https://images.unsplash.com/photo-1540965564274-c94afd472d96?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2OTU3MTA1fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1540965564274-c94afd472d96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2OTU3MTA1fA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#262626",
-    "description": "Brown wooden house under white sky",
-    "theme": "winter night stars mountains",
-    "auteur": "Casey Horner",
-    "lien_auteur": "https://unsplash.com/@mischievous_penguins?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/brown-wooden-house-under-white-sky-Mi446QuWnac?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-25": {
-    "jour": "Vendredi",
-    "url": "https://images.unsplash.com/photo-1770793861392-5f0223651d19?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MDQzMDIzfA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1770793861392-5f0223651d19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MDQzMDIzfA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#0c2640",
-    "description": "Snowy mountain range under a dark blue twilight sky",
-    "theme": "winter night stars mountains",
-    "auteur": "Kseniia Lobko",
-    "lien_auteur": "https://unsplash.com/@hello_kseniia?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/snowy-mountain-range-under-a-dark-blue-twilight-sky-YHKVnvCAU30?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-26": {
-    "jour": "Samedi",
-    "url": "https://images.unsplash.com/photo-1452302464225-6f4b431f3189?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTI0NzY3fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1452302464225-6f4b431f3189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTI0NzY3fA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#0c4073",
-    "description": "Forest trees covered by snow",
-    "theme": "snowy mountains",
-    "auteur": "Wil Stewart",
-    "lien_auteur": "https://unsplash.com/@wilstewart3?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/forest-trees-covered-by-snow-8_1UvWYAEnc?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
-  "2026-12-27": {
-    "jour": "Dimanche",
-    "url": "https://images.unsplash.com/photo-1671652207448-e2e723c97010?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MjEwNDI5fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
-    "miniature": "https://images.unsplash.com/photo-1671652207448-e2e723c97010?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MjEwNDI5fA&ixlib=rb-4.1.0&q=80&w=400",
-    "couleur": "#c0d9d9",
-    "description": "A snowy field with trees in the distance",
-    "theme": "first snow forest",
-    "auteur": "Ainārs Cekuls",
-    "lien_auteur": "https://unsplash.com/@ainarscekuls?utm_source=fonds_ecran_semaine&utm_medium=referral",
-    "lien_photo": "https://unsplash.com/photos/a-snowy-field-with-trees-in-the-distance-oyxqk1AXaf0?utm_source=fonds_ecran_semaine&utm_medium=referral"
-  },
   "2026-12-28": {
     "jour": "Lundi",
     "url": "https://images.unsplash.com/photo-1528999067745-4ee45761f79f?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MzE3Mzk2fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
@@ -218,5 +141,16 @@
     "auteur": "Shai Pal",
     "lien_auteur": "https://unsplash.com/@shaipal?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/a-mountain-with-snow-X0D4yIhkz1o?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2027-01-10": {
+    "jour": "Dimanche",
+    "url": "https://images.unsplash.com/photo-1523997596732-56d0ebb8eacf?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NDg4NjI0fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1523997596732-56d0ebb8eacf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NDg4NjI0fA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#8ca6c0",
+    "description": "Landscape photography of snow plain and mountain",
+    "theme": "snowy mountain peaks",
+    "auteur": "Alessio Soggetti",
+    "lien_auteur": "https://unsplash.com/@asoggetti?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/landscape-photography-of-snow-plain-and-mountain-xTQtznnfgqA?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
