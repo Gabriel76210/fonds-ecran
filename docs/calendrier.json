@@ -163,5 +163,16 @@
     "auteur": "Hannu Hollström",
     "lien_auteur": "https://unsplash.com/@hhollstrom?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/a-body-of-water-that-has-ice-on-it-G0txx7v50_U?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2027-01-12": {
+    "jour": "Mardi",
+    "url": "https://images.unsplash.com/photo-1764955834783-3c0a0a4a200d?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NjUwNTU0fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1764955834783-3c0a0a4a200d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NjUwNTU0fA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#a6a6a6",
+    "description": "Snow-covered mountains with a rocky cliff face and evergreen trees",
+    "theme": "snow covered valley",
+    "auteur": "David Zieglgänsberger",
+    "lien_auteur": "https://unsplash.com/@davidzz?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/snow-covered-mountains-with-a-rocky-cliff-face-and-evergreen-trees-pyd-JDjWEvc?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
