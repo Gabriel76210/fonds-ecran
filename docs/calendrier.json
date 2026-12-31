@@ -174,5 +174,16 @@
     "auteur": "David Zieglgänsberger",
     "lien_auteur": "https://unsplash.com/@davidzz?utm_source=fonds_ecran_semaine&utm_medium=referral",
     "lien_photo": "https://unsplash.com/photos/snow-covered-mountains-with-a-rocky-cliff-face-and-evergreen-trees-pyd-JDjWEvc?utm_source=fonds_ecran_semaine&utm_medium=referral"
+  },
+  "2027-01-13": {
+    "jour": "Mercredi",
+    "url": "https://images.unsplash.com/photo-1453916134073-2a51678f9470?ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NzM3NzA2fA&ixlib=rb-4.1.0&w=1290&h=2796&fit=crop&crop=entropy&fm=jpg&q=85",
+    "miniature": "https://images.unsplash.com/photo-1453916134073-2a51678f9470?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ3MTQ0fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NzM3NzA2fA&ixlib=rb-4.1.0&q=80&w=400",
+    "couleur": "#c0d9d9",
+    "description": "Bare tree during daytime",
+    "theme": "icy river winter",
+    "auteur": "Rodion Kutsaiev",
+    "lien_auteur": "https://unsplash.com/@frostroomhead?utm_source=fonds_ecran_semaine&utm_medium=referral",
+    "lien_photo": "https://unsplash.com/photos/bare-tree-during-daytime-dsxN_SUhyqc?utm_source=fonds_ecran_semaine&utm_medium=referral"
   }
 }
